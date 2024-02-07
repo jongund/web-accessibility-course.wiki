@@ -4,7 +4,7 @@ The goal of this workshop is help people understand the experience of people wit
 Time: 90 minutes
 
 ## Introduction to ARIA 
-Learn how ARIA enhances the accessibility of web pages to people with visual impairments using screen readers.  The workshop will work through creating a custom checkbox and comparing the custom checkbox to the experience of a standard HTML checkbox when using screen readers.  The steps in example includes adding keyboard, roles, properties and ways to provide accessible names to creates a fully accessible custom checkbox.  The checkbox example will also demonstrate how to support people with visual impairments through using images, character entries and SVG graphics to render the visual state of the checkbox.  Each stage in the examples will be available online for participants to try with there own computers.  In this session 
+The goal of the workshop is for participants to understand how ARIA enhances the accessibility of web pages for people with blind using screen readers.  The workshop will work through creating a custom checkbox and comparing the custom checkbox to the experience of a standard HTML checkbox when using screen readers.  The steps in example includes adding keyboard support, roles, properties and an accessible name to creates a fully accessible custom checkbox.  The checkbox example will also demonstrate how to support people with visual impairments through using images, character entries and SVG graphics to render the visual state of the checkbox.  Each stage in the examples will be available online for participants to try with there own computers and assistive technologies. 
 
 Time: 90 minutes
 
