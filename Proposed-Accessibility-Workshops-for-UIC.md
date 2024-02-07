@@ -9,6 +9,7 @@ The goal of the workshop is for participants to understand how ARIA enhances the
 Time: 90 minutes
 
 ## Choosing ARIA Roles and Keyboard Support
+The goal of the workshop is for participants to understand the relationships between widget roles and keyboard support.
 
 Time: 90 minutes
 
