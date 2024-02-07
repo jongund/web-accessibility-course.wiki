@@ -19,7 +19,7 @@ Time: 90 minutes
 
 **Note:** Participants will be expected to have their own laptop computer for testing examples in the ARIA Authoring Practices.
 
-##WOrkshop 4: Using SVG to Support Operating System High Contrast Options
+## Workshop 4: Using SVG to Support Operating System High Contrast Options
 
 Time: 90 minutes
 
