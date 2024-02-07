@@ -8,9 +8,9 @@ The goal of the session is for participants to understand the experience of peop
 **Note:** Participants will be expected to have their own laptop computer for participating in the workshop activities.
 
 ## Session 2: Landmarks, Headings, Links and Forms
-The goal of this session is for participants to understand how the basics of web page accessibility.  The session will start with how to use of landmarks and headings to support people using screen readers in understanding the content of a web page.  Participant then learn how screen readers experience navigating to links.  The session will continue with understanding the accessibility of forms through labeling, grouping, error feedback and providing instructions.  The session will includes demonstrating how screen readers make this information available to users on web pages at UIC. 
+The goal of this session is for participants to understand how the basics of web page accessibility.  The session will start with how to use of landmarks and headings to support people using screen readers in understanding the content of a web page.  Participant then learn how screen readers experience navigating to links.  The session will continue with understanding the accessibility of forms through labeling, grouping, error feedback and providing instructions.  The session will also the issues related to navigation menus and the tradeoffs to developers and users for different techniques.  The session will includes demonstrating how screen readers make this information available to users on web pages at UIC. 
 
-**Participants:** Participants should have some experience designing for the web and/or creating websites.
+**Participants:** Participants should have some experience designing and/or creating websites.
 
 Time: 90 minutes
 
@@ -26,7 +26,7 @@ The goal of this session is for participants to understand how ARIA enhances the
 **Note:** Participants will be expected to have their own laptop computer for testing each step in the checkbox example development.
 
 ## Session 4: ARIA Building Blocks
-The goal of the workshop is for participants to understand the relationships between widget roles and keyboard support.  
+The goal of the session is for participants to understand the essential concepts and best practices for creating accessible websites and the role ARIA can play in accessibility.  The session will start with an overview of how HTML, CSS and ARIA markup is combined to communicate accessibility information through operating system accessibility APIs to assistive technologies, including screen readers.   Participants will learn how keyboard support determines which roles should be used to describe content to assistive technology users.  The session will review the keyboard, roles, properties and states used by examples in the ARIA Authoring practices, including menu button, combo-box, slider and date picker dialog examples.  The session will provide information on concepts and best practices for defining accessible names and descriptions.  The session will include best practice techniques for supporting operating system high contrast settings through the use of SVG, CSS and media queries.   
 
 **Participants:** Participants should have some experience with HTML, CSS and Javascript coding.
 
@@ -34,11 +34,6 @@ Time: 90 minutes
 
 **Note:** Participants will be expected to have their own laptop computer for testing examples in the ARIA Authoring Practices.
 
-## Workshop 4: Using SVG to Support Operating System High Contrast Options
-The goal of this workshop is to understand how to create web content that can adapt to operating system high contrast settings.  The 
+## 
 
-**Participants:** Participants should have some experience with HTML, CSS and Javascript coding.
 
-Time: 90 minutes
-
-**Note:** Participants will be expected to have their own laptop computer for testing the SVG eamples.
