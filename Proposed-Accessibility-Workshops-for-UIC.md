@@ -13,13 +13,14 @@ The goal of the workshop is for participants to understand how ARIA enhances the
 **Note:** Participants will be expected to have their own laptop computer for testing each step in the checkbox example development.
 
 ## Workshop 3: Choosing ARIA Roles and Keyboard Support
-The goal of the workshop is for participants to understand the relationships between widget roles and keyboard support.
+The goal of the workshop is for participants to understand the relationships between widget roles and keyboard support.  
 
 Time: 90 minutes
 
 **Note:** Participants will be expected to have their own laptop computer for testing examples in the ARIA Authoring Practices.
 
 ## Workshop 4: Using SVG to Support Operating System High Contrast Options
+The goal of this workshop is to understand how to create web content that can adapt to operating system high contrast settings.  The 
 
 Time: 90 minutes
 
